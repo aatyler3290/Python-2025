@@ -1,3 +1,8 @@
+# Learn Python Coding in 2025
+# By John Elder
+# Codemy.com
+#################################
+#Clear The Terminal Screen
 import os
 os.system('clear')
 
